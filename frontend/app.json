@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Macros & Pasos",
+    "slug": "macros-pasos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "macros-pasos",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#29ABE2"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.macrospasos.app",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Macros & Pasos usa el sensor de movimiento para contar tus pasos diarios."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#29ABE2"
+      },
+      "package": "com.macrospasos.app",
+      "permissions": ["android.permission.ACTIVITY_RECOGNITION"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-font"
+      ],
+      "expo-asset",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Macros & Pasos usa el sensor de movimiento para contar tus pasos diarios."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
